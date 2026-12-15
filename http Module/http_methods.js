@@ -19,6 +19,7 @@ const server=http.createServer((req,res)=>{
 server.listen(3000 , ()=>{
     console.log("Server is running...")
 }) 
+
 //  const server=http.createServer((req,res)=>{
 //    console.log("Server is Created")
 //    res.end("Welcome From Server")
