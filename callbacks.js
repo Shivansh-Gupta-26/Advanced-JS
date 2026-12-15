@@ -1,7 +1,7 @@
-// Promise.resolve().then(()=>{
-//   console.log("Promise Resolved");
+Promise.resolve().then(()=>{
+  console.log("Promise Resolved");
 
-// })
+})
 
 
 function getUser(id, callback){
