@@ -87,9 +87,9 @@ app.post("/api/v1/books",(req,res)=>{
         status:"Success",
         message:"Book successfully added"
     })
-    //  console.log("Post req");
-    //  console.log(req.body);
-    // res.json(req.body)
+     console.log("Post req");
+     console.log(req.body);
+    res.json(req.body)
 })
 
 app.patch("/api/v1/books/:id",(req,res)=>{
