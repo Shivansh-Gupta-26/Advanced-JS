@@ -30,19 +30,19 @@ server.listen(3000 , ()=>{
 
 
 
-// server.listen(3000,"127.0.0.1",()=>{            
-//     console.log("Server is running...");
-// })
+server.listen(3000,"127.0.0.1",()=>{            
+    console.log("Server is running...");
+})
 
 
-// // This create Routing.
-// fs.readFile('config.json',(err,data)=>{
-//     if(err){
-//         console.log(err);
-//     }
-//     else{
-//         console.log(data);
-//     }                
-// })
+// This create Routing.
+fs.readFile('config.json',(err,data)=>{
+    if(err){
+        console.log(err);
+    }
+    else{
+        console.log(data);
+    }                
+})
 
 
