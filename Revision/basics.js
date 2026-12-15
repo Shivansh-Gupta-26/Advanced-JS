@@ -23,9 +23,9 @@ setTimeout(()=>{
     console.log("Microtask Queue");
 }, 2000);
 
-// import fs from 'fs'
+import fs from 'fs'
 
-// const fs = require('fs');
+const fs = require('fs');
 
 function greet(){
     console.log("Hello World!");
